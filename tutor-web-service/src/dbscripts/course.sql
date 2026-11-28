@@ -17,9 +17,5 @@ create table ezy_course
     course_price INT,
     course_language varchar(30),
     course_level varchar(30),
-    posted_time TIMESTAMP default now()
-
+    posted_time TIMESTAMP not null default now()
 );
-
-grant all privileges on table ezy_course to truuser;
-grant all privileges on all sequences in schema public to truuser;
